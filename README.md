@@ -10,7 +10,7 @@
 | Parametric VaR | -1.39% | -1.99% |
 | Days worse than parametric VaR | 4.78% (expected 5%) | 1.62% (expected 1%) |
 
-![Return distribution](chart.png1)
+![Return distribution](chart.png)
 
 **Findings:**
 - At 95%, the normal model matched reality closely.
